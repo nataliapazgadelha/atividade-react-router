@@ -1,0 +1,131 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: #f8f9fa;
+  color: #111111;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.header {
+  background-color: #111111;
+  color: #ffffff;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  font-size: 1.25rem;
+}
+
+.header nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.header a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.header a:hover {
+  text-decoration: underline;
+}
+
+.main-wrapper {
+  display: flex;
+  flex: 1;
+}
+
+.sidebar {
+  width: 220px;
+  background-color: #ffffff;
+  border-right: 1px solid #e0e0e0;
+  padding: 1.5rem;
+}
+
+.sidebar h3 {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.sidebar ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.sidebar a {
+  color: #111111;
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  text-decoration: underline;
+}
+
+.content {
+  flex: 1;
+  padding: 2rem;
+  background-color: #ffffff;
+  margin: 1.5rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+}
+
+.content h2 {
+  color: #111111;
+  margin-bottom: 1rem;
+}
+
+
+.content p {
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.page-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.page-links a {
+  color: #111111;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid #111111;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+}
+
+.page-links a:hover {
+  background-color: #111111;
+  color: #ffffff;
+}
+
+.footer {
+  background-color: #111111;
+  color: #ffffff;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.875rem;
+}
+
+.loading {
+  padding: 2rem;
+  text-align: center;
+  font-weight: bold;
+}
